@@ -188,7 +188,7 @@
                                                             "groupTag": "Cert_Monitoring",
                                                             "enabled": true,
                                                             "recurse": false,
-                                                            "description": "Determine Strong Certificate Binding Enforcement registry value",
+                                                            "description": "Determine Strong Certificate Binding Enforcement introduced by 10 May 2022 registry update.",
                                                             "keyName": "HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Services\\KDC",
                                                             "valueName": "StrongCertificateBindingEnforcement"
                                                         },
@@ -197,7 +197,7 @@
                                                             "groupTag": "PAC_Monitoring",
                                                             "enabled": true,
                                                             "recurse": false,
-                                                            "description": "Determine PAC Validation level by monitoring PacSignatureValidationLevel registry value",
+                                                            "description": "Determine PAC Validation level introduced by 8 Nov 2022 registry update.",
                                                             "keyName": "HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Control\\LSA\\Kerberos\\Parameters",
                                                             "valueName": "PacSignatureValidationLevel"
                                                         },
@@ -206,7 +206,7 @@
                                                             "groupTag": "PAC_Monitoring",
                                                             "enabled": true,
                                                             "recurse": false,
-                                                            "description": "Determine Cross Domain Filtering level by monitoring CrossDomainFilteringLevel registry value",
+                                                            "description": "Determine Cross Domain Filtering level introduced by 8 Nov 2022 registry update.",
                                                             "keyName": "HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Control\\LSA\\Kerberos\\Parameters",
                                                             "valueName": "CrossDomainFilteringLevel"
                                                         },
@@ -215,9 +215,27 @@
                                                             "groupTag": "PAC_Monitoring",
                                                             "enabled": true,
                                                             "recurse": false,
-                                                            "description": "Determine Audit Kerberos Ticket Logon Events by monitoring AuditKerberosTicketLogonEvents registry value",
+                                                            "description": "Determine Audit Kerberos Ticket Logon Events introduced by 8 Nov 2022 registry update.",
                                                             "keyName": "HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Services\\Netlogon\\Parameters",
                                                             "valueName": "AuditKerberosTicketLogonEvents"
+                                                        },
+                                                        {
+                                                            "name": "Client Allow Unsigned NTLM",
+                                                            "groupTag": "NTLM Signing",
+                                                            "enabled": true,
+                                                            "recurse": false,
+                                                            "description": "Client NTLM Signing behavior introduced by 10 Nov 2026 registry update.",
+                                                            "keyName": "HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Control\\LSA\\MSV1_0",
+                                                            "valueName": "ClientAllowUnsignedNtlm"
+                                                        },
+                                                        {
+                                                            "name": "Server Allow Unsigned NTLM",
+                                                            "groupTag": "NTLM Signing",
+                                                            "enabled": true,
+                                                            "recurse": false,
+                                                            "description": "Server NTLM Signing behavior introduced by 10 Nov 2026 registry update.",
+                                                            "keyName": "HKEY_LOCAL_MACHINE\\System\\CurrentControlSet\\Control\\LSA\\MSV1_0",
+                                                            "valueName": "ServerRequireNtlmSign"
                                                         }
                                                     ]
                                                 },
