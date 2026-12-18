@@ -115,6 +115,14 @@ updates to the same tag between the read and write can be overwritten; avoid
 concurrent tagging jobs. It does not implement retries or automatic rollback.
 Preview first and test against disposable resources before production use.
 
+## Suggested Tagging
+
+Utilize the tag name `Epic_Site` with values *PRI* , *ALT* or *DR* , or *IRE* to identify if the resource is part of the primary Epic on Azure deployment, used for secondary failover or disaster recovery, or is part of the IRE environment. 
+
+Utilize a tag name similar to `Epic_Profile` or `Epic_Env` with values *Prod* , *Dev* , *Train*, or *UAT* to identify if the resource is part of the production environment, or used for pre-production, training or testing purposes. 
+
+Utilize a tag name similar to `Epic_Component` or `Epic_Workload` with values such as *Clarity* , *Caboodle* , *Hyperspace* , *Kuiper* , *ODB* , *BCA* , etc. to identify the workload this resource is used for. 
+
 ## Offline tests
 
 [Epic_Tagging.Tests.ps1](./Epic_Tagging.Tests.ps1) uses Pester mocks for all
