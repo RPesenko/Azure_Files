@@ -1,0 +1,4 @@
+ResoureID,Application,Environment,Owner,CostCenter
+/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-tagging-demo/providers/Microsoft.Compute/virtualMachines/vm-demo-01,Epic,Test,Platform Team,CC100
+/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-tagging-demo/providers/Microsoft.Storage/storageAccounts/sttaggingdemo,Epic,Development,"Operations, Shared",
+/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-tagging-demo/providers/Microsoft.Network/virtualNetworks/vnet-demo,,Test,Network Team,CC200
